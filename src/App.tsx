@@ -1,14 +1,7 @@
-import { Button } from "@/components/ui/button"
+import { HomePage } from "@/pages/HomePage";
 
 function App() {
-  return(
-    <main>
-      <h1>CineSpoilerS</h1>
-      <div>
-      <Button>Click me</Button>
-    </div>
-    </main>
-  );
+  return <HomePage />;
 }
 
 export default App
