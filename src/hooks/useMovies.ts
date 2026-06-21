@@ -5,6 +5,6 @@ import { movieService } from "@/services/movie.service";
 export function useMovies() {
   return useQuery({
     queryKey: ["movies"],
-    queryFn: movieService.getMovies,
+    queryFn: () => movieService.getMovies(),
   });
 }

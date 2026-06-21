@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 export function Navbar() {
   return (
@@ -11,9 +11,14 @@ export function Navbar() {
           CineSpoilerS
         </Link>
 
-        <nav className="flex gap-6">
-          <Link to="/">Home</Link>
-          <Link to="/movies">Movies</Link>
+        <nav className="flex items-center gap-6">
+          <NavLink to="/">
+            Home
+          </NavLink>
+
+          <NavLink to="/movies">
+            Movies
+          </NavLink>
         </nav>
       </div>
     </header>
